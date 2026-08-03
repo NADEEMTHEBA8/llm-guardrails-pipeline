@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-guardrails-pipeline"
+version = "1.0.0"
+description = "Inline Sub-15ms Guardrail Proxy & Dynamic Adversarial Red-Teaming"
+authors = [{name = "Nadeem Theba", email = "nadeemtheba8@gmail.com"}]
+dependencies = [
+    "fastapi>=0.109.0",
+    "pydantic>=2.6.0",
+    "loguru>=0.7.2"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+pythonpath = "."
